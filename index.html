@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>On The Rocks – Restaurant & Bar, Rudrapur</title>
+<meta name="description" content="North Indian dining and neon-lit lounge on Kichha Bypass Rd, Rudrapur. Open daily 12–11 PM.">
+<link rel="icon" href="./logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120E0B;--bg2:#19130F;--g:#C9A24D;--g2:#E6C87A;--t:#F1E7D6;--m:#AD9F8B;--l:rgba(201,162,77,.2);--d:'Cormorant Garamond',serif;--c:Cinzel,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;scrollbar-color:var(--g) var(--bg)}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-thumb{background:var(--g);border-radius:9px}
+body{background:var(--bg);color:var(--t);font:300 15px/1.7 'Plus Jakarta Sans',sans-serif;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;z-index:99;pointer-events:none;opacity:.03;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--d);font-weight:500;line-height:1.08}
+h2{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:20px}em{color:var(--g2)}
+.e{font:500 .75rem var(--c);letter-spacing:.34em;color:var(--g);margin-bottom:12px}
+section{padding:100px max(20px,calc((100% - 1160px)/2));position:relative}
+.glow{background:radial-gradient(ellipse 60% 50% at 75% 20%,rgba(214,140,50,.13),transparent),var(--bg2)}
+.glass{background:rgba(40,29,20,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--l)}
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,var(--g),transparent);opacity:.5}
+.btn{display:inline-block;position:relative;overflow:hidden;padding:13px 28px;border-radius:99px;border:1px solid var(--g);font:600 .85rem 'Plus Jakarta Sans',sans-serif;color:var(--g2);background:transparent;cursor:pointer}
+.gold{background:linear-gradient(120deg,var(--g),var(--g2),var(--g));color:var(--bg)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,244,210,.5),transparent 65%);transform:translateX(-110%);transition:.7s}.btn:hover::after{transform:translateX(110%)}
+.crest{border-radius:50%;border:1px solid var(--l);object-fit:contain;mix-blend-mode:lighten;width:48px;height:48px}
+nav{position:fixed;z-index:20;top:10px;left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:99px}
+nav ul{display:flex;gap:30px;list-style:none;font:500 .75rem var(--c);letter-spacing:.22em}nav ul a:hover{color:var(--g2)}
+#burger{display:none;background:none;border:0;color:var(--g2);font-size:1.6rem;width:44px;position:relative;z-index:2}
+#drawer{position:fixed;inset:0;z-index:19;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;font:500 2.2rem var(--d);visibility:hidden;opacity:0;transition:.35s}
+#drawer.on{visibility:visible;opacity:1}
+header{min-height:100svh;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 20px 24px;overflow:hidden}
+#bd{position:absolute;inset:-8% 0;background:url(./photo1.png) center/cover;z-index:-2}
+header::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(18,14,11,.5),rgba(18,14,11,.9)),linear-gradient(transparent 60%,var(--bg))}
+header .crest{width:120px;height:120px;margin-bottom:22px}
+h1{font-size:clamp(3.2rem,11vw,8rem);letter-spacing:.04em}
+header p.s{font:italic 500 clamp(1.2rem,2.5vw,1.6rem) var(--d);max-width:620px;margin:16px 0 28px}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.bar{margin-top:48px;padding:12px 24px;border-radius:40px;gap:8px 32px;font-size:.8rem}.bar b{color:#7fca8a}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.frame{position:relative;padding:14px}.frame>img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.frame::before,.frame::after{content:"";position:absolute;width:60px;height:60px;border:solid var(--g)}
+.frame::before{top:0;left:0;border-width:1px 0 0 1px}.frame::after{bottom:0;right:0;border-width:0 1px 1px 0}
+.badge{position:absolute;bottom:30px;left:0;padding:12px 20px;font:600 1.3rem var(--d)}
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}.pills span{border-radius:99px;padding:9px;text-align:center;font-size:.82rem}
+.tabs{position:sticky;top:76px;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:8px;border-radius:99px}
+.tabs button{white-space:nowrap;border:0;background:none;color:var(--m);padding:8px 18px;border-radius:99px;font:inherit;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--g);color:var(--bg);font-weight:600}
+input,select,textarea{width:100%;background:rgba(0,0,0,.25);border:1px solid var(--l);border-radius:10px;color:var(--t);padding:12px;font:inherit;color-scheme:dark}
+:focus-visible{outline:2px solid var(--g2);outline-offset:2px}
+#q{max-width:420px;display:block;margin:20px 0}
+#menu h3{font-size:2rem;color:var(--g2);margin:32px 0 6px}
+.items{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.it{padding:10px 0;min-width:0}.it div{display:flex;align-items:baseline;gap:8px}.it i{flex:1;border-bottom:1px dotted rgba(201,162,77,.4);min-width:12px}.it b{font-weight:600;color:var(--g2);white-space:nowrap}.it small{display:block;color:var(--m)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:12px}
+.bento button{position:relative;overflow:hidden;border:1px solid var(--l);background:var(--bg2);cursor:zoom-in;color:var(--t)}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}.bento button:hover img{transform:scale(1.08)}
+.bento span{position:absolute;inset:auto 0 0;padding:40px 14px 10px;text-align:left;font:1.3rem var(--d);background:linear-gradient(transparent,rgba(18,14,11,.9))}
+.bento button:first-child{grid-area:span 2/span 2}.bento button:nth-child(n+4){grid-column:span 2}
+dialog{margin:auto;background:var(--bg);border:1px solid var(--l);color:var(--t);padding:12px;text-align:center;max-width:94vw}dialog::backdrop{background:rgba(8,6,4,.92)}dialog img{max-height:75vh;margin:0 auto 12px}
+.card{padding:28px;border-radius:22px;transition:translate .25s,border-color .25s}.card:hover{border-color:var(--g)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}form .w{grid-column:1/-1}label{font-size:.75rem;color:var(--m);display:block;min-width:0}
+dl dt{font:1.5rem var(--d);color:var(--g2);margin-top:18px}
+iframe{width:100%;height:100%;min-height:380px;border:1px solid var(--l);filter:invert(.9) hue-rotate(180deg) sepia(.35)}
+footer{text-align:center;padding:60px 20px 110px}footer .crest{width:84px;height:84px;margin:0 auto 14px}
+.dock{position:fixed;z-index:15;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px}.dock a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center}.dock svg{width:24px;fill:none;stroke:var(--g2);stroke-width:1.6}
+@media(max-width:820px){nav ul,nav>.btn{display:none}#burger{display:block}section{padding-block:70px}.split,.items{grid-template-columns:minmax(0,1fr)}.split{gap:40px}.bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.bento button:first-child,.bento button:nth-child(4){grid-area:auto/span 2}.bento button:nth-child(n+5){grid-column:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="glass">
+<a href="#top" aria-label="On The Rocks home"><img class="crest" src="./logo.png" alt="On The Rocks logo"></a>
+<ul><li><a href="#story">Story</a></li><li><a href="#menu">Menu</a></li><li><a href="#atmosphere">Atmosphere</a></li><li><a href="#reserve">Reserve</a></li><li><a href="#visit">Visit</a></li></ul>
+<a class="btn gold" href="#reserve">Book a Table</a>
+<button id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav>
+<div id="drawer"><a href="#story">Story</a><a href="#menu">Menu</a><a href="#atmosphere">Atmosphere</a><a href="#reserve">Reserve</a><a href="#visit">Visit</a></div>
+
+<header id="top">
+<div id="bd"></div>
+<img class="crest" src="./logo.png" alt="">
+<p class="e">EST. 2023 • RUDRAPUR</p>
+<h1>ON THE ROCKS</h1>
+<p class="s">Where evenings turn golden, cocktails are crafted with soul, and Rudrapur gathers.</p>
+<div class="row"><a class="btn gold" href="#reserve">Reserve a Table</a><a class="btn glass" href="#menu">Explore Menu</a></div>
+<div class="row bar glass"><span><b>●</b> Open Daily till 11 PM</span><span>4.7 ★ (40+ Reviews)</span><span>Kichha Bypass Rd</span></div>
+</header>
+
+<section id="story" class="glow"><div class="split">
+<div class="frame up"><img src="./photo2.png" alt="Inside On The Rocks" loading="lazy"><div class="badge glass">4.7 ★ Rated Lounge</div></div>
+<div class="up"><p class="e">THE EXPERIENCE</p><h2>Long lunches,<br><em>brighter nights</em></h2>
+<p>Rudrapur’s bar and grill keeps two moods under one roof. By day it is a relaxed, family-friendly table for North Indian food. After dark the neon comes up, the bar gets busy and the evening runs on good pours and better company.</p>
+<div class="pills"><span class="glass">12+ Signature Cocktails</span><span class="glass">60+ Spirits & Brews</span><span class="glass">Weekend DJ Nights</span><span class="glass">Kids’ Menu Available</span></div></div>
+</div></section>
+
+<section id="menu"><p class="e">BAR & KITCHEN</p><h2>The <em>menu</em></h2>
+<div class="tabs glass" id="tabs"></div>
+<input id="q" type="search" placeholder="Search whiskey, cocktail, beer..." aria-label="Search the menu">
+<div id="list" aria-live="polite"></div></section>
+<hr>
+<section id="atmosphere" class="glow"><p class="e">ATMOSPHERE</p><h2>Inside <em>The Rocks</em></h2><div class="bento" id="bento"></div></section>
+<dialog id="lb"><img id="li" alt=""><div class="row"><button class="btn" data-s="-1">Previous</button><button class="btn" data-s="0">Close</button><button class="btn" data-s="1">Next</button></div></dialog>
+
+<section id="reserve"><div class="split">
+<div class="up"><p class="e">RESERVATIONS</p><h2>Your table <em>awaits</em></h2>
+<dl><dt>Curated weekend nights</dt><dd>DJ sets and a full bar.</dd><dt>Private celebrations</dt><dd>Birthdays, anniversaries and office evenings.</dd><dt>Open daily</dt><dd>12 PM – 11 PM</dd><dt>Direct concierge</dt><dd><a href="tel:+919927160100">+91 99271 60100</a></dd></dl></div>
+<form id="f" class="card glass up">
+<label>Name<input name="Name" required autocomplete="name"></label><label>Phone<input name="Phone" type="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel"></label>
+<label>Guests<input name="Guests" type="number" min="1" max="50" value="2" required></label><label>Occasion<select name="Occasion"><option>Casual dining</option><option>Birthday</option><option>Anniversary</option><option>Corporate</option><option>DJ night</option></select></label>
+<label>Date<input name="Date" type="date" required></label><label>Time<input name="Time" type="time" min="12:00" max="23:00" required></label>
+<label class="w">Special requests<textarea name="Requests" rows="3"></textarea></label>
+<button class="btn gold w">Confirm via WhatsApp</button></form>
+</div></section>
+
+<section id="visit" class="glow"><p class="e">VISIT</p><h2>Find us on the <em>bypass</em></h2><div class="split">
+<div class="card glass up"><p>Ward No 4, Plot-23, Kichha Bypass Rd, Near Mahindra Showroom, Rudrapur, Uttarakhand 263153</p><p>Open Daily · 12:00 PM – 11:00 PM<br>4.7 ★ (40+ Google Reviews)<br>₹800–1,000 per person</p><p style="color:var(--g2);margin:14px 0">Wi-Fi · Kids’ Menu · Reservations · Bar & Grill</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=On+The+Rocks+Kichha+Bypass+Rd+Rudrapur">Open in Maps</a></div>
+<iframe title="Map to On The Rocks" loading="lazy" src="https://www.google.com/maps?q=Plot+23+Kichha+Bypass+Rd+near+Mahindra+Showroom+Rudrapur+263153&output=embed"></iframe>
+</div></section>
+<hr>
+<footer><img class="crest" src="./logo.png" alt="On The Rocks"><p><a href="https://instagram.com/ontherocks_1" target="_blank" rel="noopener">Instagram @ontherocks_1</a> · <a href="tel:+919927160100">+91 99271 60100</a></p><p style="color:var(--m)">Drink Responsibly. Alcohol is served only to guests of legal drinking age.</p></footer>
+<div class="dock">
+<a class="glass" href="https://wa.me/919927160100" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.500z"/><path d="M8.500 8c0 4 3.500 7.500 7.500 7.500l1-1.800-2.500-1.200-1 1c-1.500-.6-2.500-1.600-3-3l1-1L10.300 7z"/></svg></a>
+<a class="glass" href="tel:+919927160100" aria-label="Call"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+// name,30ml price,bottle price  OR  name,price,note
+const M=[
+['Single Malt & Premium','Glenlivet 12y,249,7200;Glenfiddich 12y,269,8040;Indri,249,6740;Rampur,249,6740;Royale Salute,1053,26330;JW Black Label,249,5980;JW Red Label,229,4120;JW Blonde,229,4460;Chivas Regal 12y,249,5980;Jack Daniel’s No. 7,249,7040;Jack Daniel’s Fire,249,7000;Ballantine’s Finest,199,3200;Dewar’s White Label,199,3320'],
+['Scotch, Whiskey & Rum','Black Dog 8y,199,3280;Black Dog 12y,229,4480;100 Pipers 8y,199,3220;100 Pipers 12y,199,3550;Teacher’s 50,199,3760;Teacher’s Highland,199,3040;Black & White,199,3220;Vat 69,199,3140;Blenders Pride Black,99,2080;Blenders Pride Blue,99,2300;Whistler,99,2040;Antiquity,99,2100;Signature,99,2000;Royal Ranthambore,129,3260;Jameson,229,4800;Jagermeister,399,6920;Old Monk,99,1400;Old Monk Coffee,99,1766;Bacardi Limón / Black / Carta Blanca,99;Camikara Rum,139,3860'],
+['Vodka, Gin, Tequila & Beer','Grey Goose,249,6220;Absolut,129,3740;Smirnoff Minty Jamun,99,1960;Magic Moments,99,1520;Tanqueray,149,3540;Bombay,149,4060;Jaisalmer,199,6380;Beefeater,149,3980;Jose Cuervo,149,5260;Camino Gold / Silver,149,4920;Carlsberg Elephant (bottle),339;Carlsberg Elephant (can),249;Tuborg Strong (bottle),339;Kingfisher Ultra Max 330 ml,199;Kingfisher Strong (can),249;Bro Code,249;Bacardi Breezer,199'],
+['Signature Cocktails','Long Island Ice Tea,445,Vodka, gin, rum, tequila, triple sec, cola;Margarita,375,Tequila, triple sec, lime, salt;Cosmopolitan,345,Vodka, triple sec, cranberry, lime;Mojito,345,White rum, mint, lime, soda;Whisky Sour,345,Whisky, lemon, sugar;Pina Colada,345,Rum, coconut, pineapple;Raspberry Fizz,345,Gin, raspberry, lemon, soda;Sex on the Beach,345,Vodka, peach, orange, cranberry;The Pegu,345,Gin, orange curaçao, lime, bitters;Pink Lady,345,Gin, grenadine, lemon, cream;Grape Rocket,345,Vodka, grape, lime'],
+['Mocktails & Refreshers','Virgin Mojito,195,Mint, lime, soda;Blue Eyes,195,Blue curaçao syrup, lemon, soda;Guava Sunrise,195,Guava, grenadine, lime;Shirley Temple,195,Ginger ale, grenadine;Ale Surprise,195,Ginger ale, citrus;Virgin Mojito Mania,185;Mojito Flavours,,Classic · Strawberry · Watermelon · Masala · Mango · Pineapple Coconut'],
+['Kitchen & Kids','Starters,,North Indian favourites to share;Smoky grills,,Tandoor-style heat and char;Curries,,Slow-cooked North Indian gravies;Breads,,Fresh from the tandoor;Kids’ Menu,,A dedicated menu for younger guests. Ask your server.']];
+const rs=n=>'₹'+Number(n).toLocaleString('en-IN');
+let tab=0;
+function draw(){
+ const q=$('#q').value.trim().toLowerCase();let h='';
+ M.forEach(([t,s],i)=>{
+  const rows=s.split(';').map(r=>r.split(',')).filter(r=>q?(t+' '+r.join(' ')).toLowerCase().includes(q):i===tab);
+  if(!rows.length)return;
+  h+=`<h3>${t}</h3>${i<3?'<small>30 ML | BOTTLE (beers and coolers per serve)</small>':''}<div class="items">`+rows.map(([n,p,...x])=>{
+   const bottle=i<3&&x[0];
+   return `<div class="it"><div><span>${n}</span><i></i><b>${p?rs(p):''}${bottle?' | '+rs(bottle):''}</b></div>${i>2?`<small>${x.join(', ')}</small>`:''}</div>`}).join('')+'</div>';
+ });
+ $('#list').innerHTML=h||'<p>No match. Try “whiskey”, “cocktail” or “beer”.</p>';
+ $$('#tabs button').forEach((b,i)=>b.setAttribute('aria-pressed',!q&&i===tab));
+ window.ScrollTrigger&&ScrollTrigger.refresh();
+}
+M.forEach(([t],i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{tab=i;$('#q').value='';draw()};$('#tabs').append(b)});
+$('#q').oninput=draw;draw();
+
+const G=['The Bar','Neon Corridor','Crafted Pours','Evening Ambience','North Indian Grill','Private Lounge'];let cur=0;
+const show=i=>{cur=(i+6)%6;$('#li').src=`./photo${cur+1}.png`;$('#li').alt=G[cur]};
+G.forEach((c,i)=>{const b=document.createElement('button');b.innerHTML=`<img src="./photo${i+1}.png" alt="${c}" loading="lazy"><span>${c}</span>`;b.onclick=()=>{show(i);$('#lb').showModal()};$('#bento').append(b)});
+$$('#lb button').forEach(b=>b.onclick=()=>+b.dataset.s?show(cur+ +b.dataset.s):$('#lb').close());
+
+const burger=$('#burger'),drawer=$('#drawer');
+const menu=o=>{drawer.classList.toggle('on',o);burger.setAttribute('aria-expanded',o);burger.textContent=o?'✕':'☰';document.body.style.overflow=o?'hidden':''};
+burger.onclick=()=>menu(!drawer.classList.contains('on'));
+$$('#drawer a').forEach(a=>a.onclick=()=>menu(false));
+addEventListener('keydown',e=>e.key==='Escape'&&menu(false));
+
+const f=$('#f'),now=new Date();
+f.elements.Date.min=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+f.onsubmit=e=>{e.preventDefault();
+ const msg='Table request – On The Rocks\n'+[...new FormData(f)].filter(([,v])=>v).map(([k,v])=>k+': '+v).join('\n');
+ const u='https://wa.me/919927160100?text='+encodeURIComponent(msg);
+ window.open(u,'_blank')||(location.href=u)};
+
+if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ gsap.registerPlugin(ScrollTrigger);
+ $$('.up,h2').forEach(el=>gsap.from(el,{opacity:0,y:32,duration:1,ease:'power3.out',clearProps:'all',scrollTrigger:{trigger:el,start:'top 88%',once:true}}));
+ gsap.to('#bd',{yPercent:7,ease:'none',scrollTrigger:{trigger:'header',start:'top top',end:'bottom top',scrub:true}});
+ $$('.card').forEach(c=>{c.onpointermove=e=>{if(e.pointerType!=='mouse')return;const r=c.getBoundingClientRect();c.style.translate=`${(e.clientX-r.left-r.width/2)/90}px -6px`};c.onpointerleave=()=>c.style.translate=''});
+}
+</script>
+</body>
+</html>
